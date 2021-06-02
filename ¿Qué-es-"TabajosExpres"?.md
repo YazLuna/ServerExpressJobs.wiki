@@ -1,0 +1,7 @@
+El **objetivo** de la Trabajos Exprés es ofrecer servicios sin salir de casa y la persona que contrata pueda elegir el mejor servicio para resolver su necesidad, de igual forma las personas pueden ofrecer servicios con el fin de publicar el precio por su servicio y llegar a un mayor número de personas.
+
+
+Actualmente, con la **situación actual** de la pandemia, las personas no pueden salir de su casa, por lo que contratar a una persona para hacer servicios como plomería, carpintería, albañilería que esté dentro de su presupuesto, se ha vuelto difícil. Por otro lado, las personas que se dedican a estos oficios han visto pérdidas en su trabajo, debido a la misma situación de la pandemia. 
+Por lo cual hemos decidido crear “Trabajos Exprés” para que así tanto clientes como trabajadores puedan resolver sus necesidades. Por parte de los clientes pueden conseguir alguien que esté dentro de su presupuesto y por parte de los trabajadores podrán conseguir un trabajo, todo sin necesidad de salir de casa. 
+
+Para leer más a detalle la documentación de la visión y requisitos acceda a ella mediante el siguiente [link](https://drive.google.com/drive/folders/1VyQ8tqiA7Q2J0zhWDIwg581wJdBFusmK?usp=sharing)
